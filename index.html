@@ -37,15 +37,14 @@
     </header>
 
     <main class="page-shell">
-      <!-- NEXT EVENT BANNER: update the date and text here for each new event -->
+      <!-- NEXT EVENT BANNER: filled automatically by assets/js/events.js from assets/data/events.json -->
       <aside class="survey-announcement" aria-label="Next event announcement">
         <div>
           <p class="survey-announcement-label">
-            Next event: Chapter Happy Hour, Thursday, December 10
+            Next event: <span data-ne-title>GISCO/SCGIS Co-Sponsored Event Odell Brewing Company</span><span data-ne-hide-if-none>,
+            <span data-ne-longdate>Thursday, January 21</span></span>
           </p>
-          <p>
-            5:30pm-7:30pm at Edgewater Beer Garden, 2508 Gray St, Edgewater, CO.
-          </p>
+          <p data-ne-summary>5:30pm-7:30pm at Odell Brewing Company.</p>
         </div>
         <a class="survey-announcement-link" href="#events">See event details</a>
       </aside>
@@ -87,27 +86,28 @@
           </p>
         </div>
 
-        <!-- NEXT EVENT HIGHLIGHT: edit the date, title, and details for each new event -->
+        <!-- NEXT EVENT HIGHLIGHT: filled automatically by assets/js/events.js from assets/data/events.json -->
         <article class="event-highlight" aria-label="Next SCGIS Colorado event">
-          <div class="event-date" aria-hidden="true">
-            <span class="event-month">Dec</span>
-            <span class="event-day">10</span>
+          <div class="event-date" aria-hidden="true" data-ne-hide-if-none>
+            <span class="event-month" data-ne-month>Jan</span>
+            <span class="event-day" data-ne-day>21</span>
           </div>
           <div class="event-details">
             <p class="note-label">Next event</p>
-            <h2>SCGIS Colorado Chapter Happy Hour</h2>
-            <p class="event-meta">
-              <time datetime="2026-12-10T17:30-07:00">Thursday, December 10th</time><br />
-              5:30pm-7:30pm<br />
-              Edgewater Beer Garden<br />
-              2508 Gray St, Edgewater, CO
+            <h2 data-ne-title>GISCO/SCGIS Co-Sponsored Event Odell Brewing Company</h2>
+            <p class="event-meta" data-ne-hide-if-none>
+              <time datetime="2027-01-21T17:30:00-07:00" data-ne-datetime data-ne-longdate>Thursday, January 21</time><br />
+              <span data-ne-hours>5:30pm-7:30pm</span><br />
+              <span data-ne-location>Odell Brewing Company</span>
             </p>
             <a
               class="pill-link event-link"
-              href="https://www.linkedin.com/groups/40153001/"
+              href="https://www.google.com/calendar/event?eid=MG5jczZ1c3B2anV2NTZvOGhnbjQ4OGdxMXIgc2NnaXNfY29sb3JhZG9fY2hhcHRlckBzY2dpcy5vcmc&amp;ctz=America/Denver"
               target="_blank"
               rel="noreferrer"
-              >See the post on LinkedIn</a
+              data-ne-link
+              data-ne-hide-if-none
+              >See event details</a
             >
           </div>
         </article>
@@ -146,21 +146,16 @@
 
         <div class="updates-grid">
           <article class="note-card">
-            <div class="update-date-tile" aria-hidden="true">
-              <span>December 10</span>
+            <div class="update-date-tile" aria-hidden="true" data-ne-hide-if-none>
+              <span data-ne-monthday>January 21</span>
             </div>
-            <p class="note-label">Event</p>
-            <h3>Chapter Happy Hour, December 10</h3>
-            <p>
-              Join us Thursday, December 10th, 5:30pm-7:30pm at Edgewater Beer
-              Garden, 2508 Gray St, Edgewater, CO.
-            </p>
+            <p class="note-label">Next event</p>
+            <h3 data-ne-title>GISCO/SCGIS Co-Sponsored Event Odell Brewing Company</h3>
+            <p data-ne-summary>5:30pm-7:30pm at Odell Brewing Company.</p>
             <a
               class="pill-link"
-              href="https://www.linkedin.com/groups/40153001/"
-              target="_blank"
-              rel="noreferrer"
-              >See the post on LinkedIn</a
+              href="#events"
+              >See event details</a
             >
           </article>
 
@@ -422,5 +417,6 @@
       </div>
     </footer>
     <script src="assets/js/header.js" defer></script>
+    <script src="assets/js/events.js" defer></script>
   </body>
 </html>
